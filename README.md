@@ -12,7 +12,7 @@ A Streamlit app that uses Google Gemini to summarize PDF and TXT files.
 
 You need Python and Git installed.
 
-    ### a) Linux
+    a) Linux
         ```bash
         git clone https://github.com/X7RYQ/AI-Document-Summarizer.git
         cd AI-Document-Summarizer
@@ -22,7 +22,7 @@ You need Python and Git installed.
         cp .env.example .env
         ```
 
-    ### b) Windows (Command Prompt)
+    b) Windows (Command Prompt)
         ```bat
         git clone https://github.com/X7RYQ/AI-Document-Summarizer.git
         cd AI-Document-Summarizer
@@ -46,3 +46,7 @@ Then upload a file. You can test with the documents in `sample_docs`.
 - `app.py`: user interface
 - `extractor.py`: reads text from PDF and TXT files
 - `summarizer.py`: sends requests to Gemini
+
+## Folders
+- `sample_docs`: sample documents to use for testing purposes 
+- `screenshots`: screenshots of each functions
