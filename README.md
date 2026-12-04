@@ -12,25 +12,25 @@ A Streamlit app that uses Google Gemini to summarize PDF and TXT files.
 
 You need Python and Git installed.
 
-    a) Linux
-        ```bash
-        git clone https://github.com/X7RYQ/AI-Document-Summarizer.git
-        cd AI-Document-Summarizer
-        python3 -m venv venv
-        source venv/bin/activate
-        pip install -r requirements.txt
-        cp .env.example .env
-        ```
+### Linux
+```bash
+git clone https://github.com/X7RYQ/AI-Document-Summarizer.git
+cd AI-Document-Summarizer
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+```
 
-    b) Windows (Command Prompt)
-        ```bat
-        git clone https://github.com/X7RYQ/AI-Document-Summarizer.git
-        cd AI-Document-Summarizer
-        py -m venv venv
-        venv\Scripts\activate
-        pip install -r requirements.txt
-        copy .env.example .env
-        ```
+### Windows (Command Prompt)
+```bat
+git clone https://github.com/X7RYQ/AI-Document-Summarizer.git
+cd AI-Document-Summarizer
+py -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env
+```
 
 ### API key
 Open the `.env` file and set `GEMINI_API_KEY` to your own Gemini API key from Google AI Studio.
