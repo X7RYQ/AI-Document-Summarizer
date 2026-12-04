@@ -1,2 +1,4 @@
 pypdf
 streamlit
+google-genai
+python-dotenv

@@ -1,5 +1,3 @@
-# Text extraction for TXT and PDF documents
-
 import io
 from pypdf import PdfReader
 from pypdf.errors import PdfReadError
